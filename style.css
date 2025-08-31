@@ -1,0 +1,79 @@
+href {
+    color: rgb(0, 0, 0);
+}
+
+body{
+    width: 1080px;
+    margin: 0 auto;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header img{
+    width: 150px;
+    height: 150px;
+}
+
+header ul{
+    width: 540px;
+    padding:0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header li{
+    list-style: none;
+    font-size: 20px;
+    font-weight: bold;
+} 
+
+header li:hover{
+    opacity: 0.4;
+}
+
+img {
+    width: 30 px;
+}
+.intro-main{
+    display: flex;
+    justify-content: space-between;
+}
+div{
+    background-color: rgb(184, 232, 81);
+}
+
+
+.study-main table th{
+    border: 1px solid black;
+    width: 400px;
+    height: 50px;
+}
+
+.study-main table td{
+    border: 1px solid black;
+    height: 80px;
+}
+main{
+    display: flex;
+}
+    
+.eiennnowakasa {
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
